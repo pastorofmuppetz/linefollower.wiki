@@ -57,5 +57,7 @@ Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś
 
 Robot pokonuje łuki i zakręty pod kątem ostrym stopni z bardzo dobrą precyzją, idealnie się trzyma toru, oscylacje po wyjściu z zakrętu są niewielkie i szybko tłumione przez regulator. W przypadku, kiedy regulator nie zdąży nakierować robota na tor (na przykład przy konieczności obrócenia robota o bardzo duży kąt - powyżej 90 stopni) i czujniki stracą kontakt z czarną linią, wykonywane są odpowiednie polecenia, w celu skorygowania toru jazdy. Brak możliwości obrotu czujnika podczerwieni powoduje, że robot pokonuje przeszkodę tylko o założonych rozmiarach. Można byłoby to zmienić w bardzo łatwy sposób, stosując czujnik ultradźwiękowy umieszony z boku robota lub zastosować trzeci silnik i odpowiednią przekładnię do obrotu. Ze względu na znane rozmiary przeszkody, nie zastosowano tych metod, w celu ograniczenia masy całego robota. Z innych ulepszeń, można byłoby skorygować nieco samą budowę jednostki, w celu przesunięcia środka ciężkości bliżej osi kół napędzanych, dzięki czemu jeszcze wyraźniej zostałyby ograniczone oscylacje robota.
 
+A [tutaj](https://www.youtube.com/playlist?list=PLX5ue2SLsHSyDhuSfKje97lOrbXwd7Tsc) zamieszczamy filmy z przejazdu
+
 
 
