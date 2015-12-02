@@ -44,3 +44,17 @@ Oddzielne sterowanie zastosowano z dwóch powodów. Jednym z nich był fakt, że
 
 Drugim powodem był fakt, iż wartości z czujnika EV3 i NXT różniły się w znaczny sposób (przy odczycie koloru białego: EV3 – ok. 55, NXT – ok. 578; koloru czarnego: EV3 – ok. 6, NXT – ok. 320). Normalizowanie odczytów z NXT funkcją liniową, nie rozwiązało całkowicie problemu (działanie algorytmu było wrażliwe na pobrane przed rozpoczęciem jazdy wartości koloru białego i czarnego oraz na poziom oświetlenia planszy). Dlatego w algorytmie ograniczyliśmy w znaczny sposób mieszanie i porównywanie odczytów z obu czujników jednocześnie.
 
+##Szczegółowy algorytm
+
+Wynik obliczenia regulatora PID jest mnożony przez pewną stałą, a następnie odejmowany od maksymalnej prędkości silnika (300 jednostek tj. ok. 56% maksymalnej prędkości kątowej silników). Wartość stałej zależy od tego jak bardzo trzeba skorygować tor jazdy robota – jeśli wymagana jest duża zmiana– stała ta jest duża, jeśli niewielka – wartość współczynnika maleje.
+
+Oprócz tego zastosowano funkcje awaryjne, w przypadku zgubienia przez robota toru. Sprawdzają one, który czujnik był jako ostatni w pełni na czarnej linii i w tę właśnie stronę obraca robota, aby odnalazł linię, po której ma jechać.
+
+Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś przeszkody na torze. Kiedy wartość z czujnika podczerwieni zmniejszy się do odpowiedniej wartości (tj. ok. 14 jednostek), robot obraca się w jedną stronę o 90 stopni, następnie jedzie przez ok. 1 sekundy z pełną szybkością, obraca się w drugą stronę o 90 stopniu, jedzie z pełną szybkością przez ok. 3 sekund, obraca się jeszcze raz w tę samą stronę co poprzednio i jedzie już z prędkością nieco mniejszą, aż do momentu odnalezienia z powrotem czarnej lini. Dalej realizowany jest standardowy algorytm zakładający regulację regulatorami PID.
+
+#Rezultaty i przejazdy
+
+Robot pokonuje łuki i zakręty pod kątem ostrym stopni z bardzo dobrą precyzją, idealnie się trzyma toru, oscylacje po wyjściu z zakrętu są niewielkie i szybko tłumione przez regulator. W przypadku, kiedy regulator nie zdąży nakierować robota na tor (na przykład przy konieczności obrócenia robota o bardzo duży kąt - powyżej 90 stopni) i czujniki stracą kontakt z czarną linią, wykonywane są odpowiednie polecenia, w celu skorygowania toru jazdy. Brak możliwości obrotu czujnika podczerwieni powoduje, że robot pokonuje przeszkodę tylko o założonych rozmiarach. Można byłoby to zmienić w bardzo łatwy sposób, stosując czujnik ultradźwiękowy umieszony z boku robota lub zastosować trzeci silnik i odpowiednią przekładnię do obrotu. Ze względu na znane rozmiary przeszkody, nie zastosowano tych metod, w celu ograniczenia masy całego robota. Z innych ulepszeń, można byłoby skorygować nieco samą budowę jednostki, w celu przesunięcia środka ciężkości bliżej osi kół napędzanych, dzięki czemu jeszcze wyraźniej zostałyby ograniczone oscylacje robota.
+
+
+
