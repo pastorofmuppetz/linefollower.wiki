@@ -27,7 +27,7 @@ Poniżej zamieszczamy zdjęcia:
 
 
 -[zdjęcie 1](https://drive.google.com/file/d/0BwejoKXvKDwBeDhFRGU5M2tCQ3M/view?usp=sharing)   
--[zdjęcie 2](https://drive.google.com/file/d/0BwejoKXvKDwBYU1YUXZiLTRhekE/view?usp=sharing) 
+-[zdjęcie 2](https://drive.google.com/file/d/0BwejoKXvKDwBYU1YUXZiLTRhekE/view?usp=sharing)     
 -[zdjęcie 3](https://drive.google.com/file/d/0BwejoKXvKDwBcFFfV3FFRlc0Vjg/view?usp=sharing)  
 -[zdjęcie 4](https://drive.google.com/file/d/0BwejoKXvKDwBeThDSlEzTHR4UUU/view?usp=sharing)
 
