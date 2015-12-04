@@ -45,7 +45,7 @@ Interesującą kwestią jest zastosowanie 2 oddzielnych regulatorów PID dla pos
 
 W sytuacjach awaryjnych, jak jednorazowy, niepoprawny odczyt z czujników, nierównomierne rozłożenie światła na planszy albo zmiana warunków oświetlenia w zależności od pory dnia, stosujemy algorytmy awaryjne, umożliwiające robotowi odnalezienie czarnej linii oraz powrót na trasę.
 
-Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś przeszkody na torze. Kiedy wartość z czujnika podczerwieni zmniejszy się do odpowiedniej wartości (tj. ok. 14 jednostek), robot wykonuje procedurę omijania przeszkody, kiedy znajdzie z powrotem czarną linię, powraca do realizowania standardowego algorytmu zakładający regulację PID.
+Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś przeszkody na torze. Kiedy wartość z czujnika podczerwieni zmniejszy się do odpowiedniej wartości (tj. ok. 14 jednostek), robot wykonuje procedurę omijania przeszkody. Kiedy znajdzie z powrotem czarną linię, powraca do realizowania standardowego algorytmu zakładającego regulację PID.
 
 [Schemat blokowy](https://drive.google.com/file/d/0B4YfUIpOEYJcX3o5NE95NHNWUTQ/view?usp=sharing)
 
