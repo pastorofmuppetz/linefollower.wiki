@@ -48,6 +48,7 @@ W sytuacjach awaryjnych, jak jednorazowy, niepoprawny odczyt z czujników, nier�
 Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś przeszkody na torze. Kiedy wartość z czujnika podczerwieni zmniejszy się do odpowiedniej wartości (tj. ok. 14 jednostek), robot wykonuje procedurę omijania przeszkody, kiedy znajdzie z powrotem czarną linię, powraca do realizowania standardowego algorytmu zakładający regulację PID.
 
 [Schemat blokowy](https://drive.google.com/file/d/0B4YfUIpOEYJcR2FWUUd4cVJZVkU/view?usp=sharing)
+
 [Kod źródłowy programu](https://drive.google.com/file/d/0B4YfUIpOEYJcT1BrMTVUU1BjY1k/view?usp=sharing)
 
 
