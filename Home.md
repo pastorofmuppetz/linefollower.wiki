@@ -47,7 +47,7 @@ W sytuacjach awaryjnych, jak jednorazowy, niepoprawny odczyt z czujników, nier�
 
 Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś przeszkody na torze. Kiedy wartość z czujnika podczerwieni zmniejszy się do odpowiedniej wartości (tj. ok. 14 jednostek), robot wykonuje procedurę omijania przeszkody, kiedy znajdzie z powrotem czarną linię, powraca do realizowania standardowego algorytmu zakładający regulację PID.
 
-[Schemat blokowy](https://drive.google.com/file/d/0B4YfUIpOEYJcR2FWUUd4cVJZVkU/view?usp=sharing)
+[Schemat blokowy](https://drive.google.com/file/d/0B4YfUIpOEYJcX3o5NE95NHNWUTQ/view?usp=sharing)
 
 [Kod źródłowy programu](https://drive.google.com/file/d/0B4YfUIpOEYJcT1BrMTVUU1BjY1k/view?usp=sharing)
 
@@ -57,4 +57,3 @@ Algorytm przewiduje także specjalne działanie w przypadku odnalezienia jakieś
 Robot pokonuje łuki i zakręty pod kątem 45 stopni z bardzo dobrą precyzją, idealnie się trzyma toru, oscylacje po wyjściu z zakrętu są niewielkie i szybko tłumione przez regulator. W przypadku, kiedy regulator nie zdąży nakierować robota na tor (na przykład przy konieczności obrócenia robota o bardzo duży kąt - powyżej 90 stopni) i czujniki stracą kontakt z czarną linią, wykonywane są odpowiednie polecenia, w celu skorygowania toru jazdy. Brak możliwości obrotu czujnika podczerwieni powoduje, że robot pokonuje przeszkodę tylko o założonych rozmiarach. Można byłoby to zmienić w bardzo łatwy sposób, stosując czujnik ultradźwiękowy umieszczony z boku robota lub zastosować trzeci silnik i odpowiednią przekładnię do obrotu czujnika. Ze względu na znane rozmiary przeszkody, nie zastosowano tych metod, w celu ograniczenia masy całego robota. Z innych ulepszeń, można byłoby skorygować nieco samą budowę jednostki, w celu przesunięcia środka ciężkości bliżej osi kół napędzanych, dzięki czemu jeszcze wyraźniej zostałyby ograniczone oscylacje robota.
 
 A [tutaj](https://www.youtube.com/playlist?list=PLX5ue2SLsHSyDhuSfKje97lOrbXwd7Tsc) zamieszczamy filmy z przejazdu
-
