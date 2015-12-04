@@ -37,7 +37,7 @@ Poniżej zamieszczamy zdjęcia:
 
 Program został napisany w Pythonie. Głównym elementem algorytmu wykorzystywanym w programie jest regulacja jazdy robota po linii, za pomocą regulatora PID. Właściwości wyżej wymienionego regulatora są oczywiste. Po włączeniu programu na kostce, wymagany jest odczyt z planszy koloru czarnego i białego, wykorzystywany w dalszych obliczeniach. 
 
-Każdy silnik jest sterowany oddzielnie na podstawie odczytów z czujników. Na podstawie odczytów z czujnika NXT (który znajduje się po prawej stronie) sterowany jest silnik prawy. Lewy silnik – na podstawie odczytów z czujnika EV3. Każdy z silników jest sterowany poprzez regulator PID, którego wartości współczynników były dobierane metodą prób i błędów. 
+Każdy silnik jest sterowany oddzielnie na podstawie odczytów z czujników. Na podstawie odczytów z czujnika NXT (który znajduje się po prawej stronie) sterowany jest silnik prawy. Lewy silnik – na podstawie odczytów z czujnika EV3. Każdy z silników jest sterowany poprzez oddzielny regulator PID, którego wartości współczynników były dobierane metodą prób i błędów. 
 
 Regulator PID oblicza poprawkę, która jest odejmowana od wartości domyślnej silnika. Jeżeli różnica pomiędzy aktualnymi odczytami z obu czujników, wynosi mniej niż ustalona ilość jednostek, to poprawka jest tylko odejmowana od domyślnej wartości silnika. Jeżeli odczyty znajdują się w przedziale 8 - 20 jednostek (sytuacja odpowiadająca łagodnemu skrętowi lub łukowi), wówczas poprawka jest podawana z 1,5-krotnym powiększeniem. Jeżeli natomiast, różnica ta jest większa od 20 jednostek, poprawka zwiększana jest 3 razy.
 
